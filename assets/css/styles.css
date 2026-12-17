@@ -129,3 +129,23 @@
 @media(min-width:1400px){.hero h1{font-size:96px}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Image display fix: preserve full 16:9 artwork */
+.hero-art {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.hero-art > img {
+  object-fit: contain;
+}
+
+.project-image,
+.project-wide .project-image {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.image-frame img {
+  object-fit: contain;
+}
